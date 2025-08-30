@@ -4,37 +4,48 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, intial-scale=1.0">
 <title>Document</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+    .text{
+        text-transform: uppercase;
+    }
+    .underline{
+        text-decoration: underline;
+    }
+</style>
 </head>
 <body>
     <header>
         <h1>welcome to my portfolio</h1>
-    <a href="">
-        <button>
+        <div>
+    <a href="#About">
+        <button class="button">
         About
-    </button>
+    </button >
 </a>
-<a href="">
-    <button>
+<a href="#Skills">
+    <button class="button">
     Skills
-</button>
+</button >
 </a>
-<a href="">
-    <button>
-    Progects
-</button>
+<a href="#Projects">
+    <button class="button">
+    Projects
+</button >
 </a>
-<a href="">
-    <button>
+<a href="#Contact">
+    <button class="button">
     Contact
 </button>
 </a>
+ </div>
 </header>
     <main>
         <section id="About">
             <h1>Manchala Sneha</h1>
             <img src="sneha.pf.jpg" alt="a photo of me" width="300" height="300">
 
-            <P>Lorem ipsum dolor sit amet consectetur, adipisicing elit. <em>Deserunt culpa omnis minima,</em> magnam ad consectetur repudiandae tempore nostrum <br>facere architecto! Impedit cum consequuntur qui! <br>Accusantium sapiente<strong>cumque minima consequatur excepturi</strong> </P>
+            <P>This is Manchala sneha iam passionated in web development technologies and Iam very much curious in front end development <em>I have learnt the web development from code with swaroop,</em> you can click here check out my work  </P>
 
 
         </section>
@@ -45,7 +56,7 @@
     <li>HTML basics</li>
     <li>css basics</li>
     <li>JavaScript basics</li>
-    <li> C </li>
+    <li> C programming </li>
 </ol>
 </section>
         <section id="Projects">
@@ -70,36 +81,44 @@
             <h1> Contact Me </h1>
 <p>Feel free to get in touch with me using for below:</p>
 <form action="">
+    <div>
     <label for="Name">Name</label>
     <input type="text">
-    <br>
+    </div>
+    <div>
+        <label for="Email">Email</label>
+        <input type="Email">
+    </div>
+    <div>
 
-    <label for="Email">Email</label>
-    <input type="Email">
-    <br>
 
-    <b>Choose your genger:</b>
+    <b>Choose your gender:</b>
     <input type="radio" id="male" value="male">
     <label fot="male">Male</label>
     <input type="radio" id="female" value="male">
     <label for="female">Female</label>
-    <br>
+    </div>
+    <div>
 
     <b>Select your interests</b>
     <input type="checkbox" id="coding" value="coding">
     <label for="coding">Coding</label>
     <input type="checkbox" id="reading" value="reading">
     <label for="reading">Reading</label>
-    <br>
+    </div>
+    <div>
     <label for="bio">Bio (up to 200 characters):</label>
     <input type="text">
-    <br>
-    <button type="submit">Submit</button>
+    </div> 
+    <button type="submit" class="submit">submit</button>
 </form>
 </section>
 </main>
+<a href="">
+<button  class="fixedbutton"> TOP </button>
+</a>
     <footer>
-        <P>@2025 My Portfolio</P>
+        <P>@ 2025 My Portfolio</P>
     </footer>
     
 </body>
